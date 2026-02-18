@@ -1,0 +1,8 @@
+{
+  "global_kill": false,
+  "message": "Su licencia ha sido revocada por falta de pago o uso indebido. Contacte al soporte.",
+  "blacklisted_ids": [
+    "AQUÍ_PONES_LOS_ID_DE_MAQUINA_A_BLOQUEAR",
+    "OTRO_ID_PIRATA"
+  ]
+}
